@@ -1,5 +1,7 @@
 # 🚀 Compress Images Hack
 
+[🇸🇦 قراءة الشرح باللغة العربية](README-AR.md)
+
 A lightning-fast, highly optimized Python script to batch compress heavy `PNG` and `JPG` images and convert them into the modern, ultra-lightweight `WebP` format. Built to help Frontend Developers maximize website performance and Google Lighthouse scores without losing visible image quality.
 
 ## ✨ Features
